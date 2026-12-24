@@ -6,7 +6,7 @@ availability: open-to-offers
 open_to: part-time, contract, collaboration
 work_mode: remote
 location: Delhi, India
-timezone: IST (UTC+5:30)
+timezone: UTC+5:30
 areas: Java, Spring Boot, REST APIs, Gradle, Docker, JavaScript, MySQL, Testing
 links: https://github.com/Shitanshu686, https://www.linkedin.com/in/shitanshu-jha-738012342/, https://dev.to/shitanshu686/fixing-a-mutable-state-leak-in-inmemorymodelregistry-java-21-esploro-groupregulus-36ko
 ---
@@ -20,3 +20,7 @@ I am a computer science student who builds Java backend applications using Sprin
 - [esploro-group/regulus#315](https://github.com/esploro-group/regulus/pull/315) — Fixed a mutable audit history leak in `InMemoryModelRegistry.getAuditHistory` (Issue #309) by returning an unmodifiable snapshot via `List.copyOf(...)`, added AssertJ/JUnit snapshot tests, and verified the JDK 21 Gradle build in Docker.
 - [Technical write-up on Dev.to](https://dev.to/shitanshu686/fixing-a-mutable-state-leak-in-inmemorymodelregistry-java-21-esploro-groupregulus-36ko) — Documented the root cause, CI test mismatches, and Windows/Docker Gradle debugging workflow for PR #315.
 - [ShopEase Backend (`shopping-app-backend`)](https://github.com/Shitanshu686/shopping-app-backend) — Full-stack e-commerce backend built with Spring Boot, MySQL, Redis, Razorpay integration, and Docker.
+
+## How to reach me
+
+Through the links above.
