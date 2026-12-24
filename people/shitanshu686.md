@@ -1,27 +1,14 @@
 ---
 github: Shitanshu686
+name: Shitanshu Jha
 headline: Java & Spring Boot developer building backend systems and open-source tools
 availability: open-to-offers
-open_to:
-  - part-time
-  - contract
-  - collaboration
+open_to: part-time, contract, collaboration
 work_mode: remote
 location: Delhi, India
 timezone: IST (UTC+5:30)
-areas:
-  - Java
-  - Spring Boot
-  - REST APIs
-  - Gradle
-  - Docker
-  - JavaScript
-  - MySQL
-  - Testing
-links:
-  - https://github.com/Shitanshu686
-  - https://www.linkedin.com/in/shitanshu-jha-738012342/
-  - https://dev.to/shitanshu686/fixing-a-mutable-state-leak-in-inmemorymodelregistry-java-21-esploro-groupregulus-36ko
+areas: Java, Spring Boot, REST APIs, Gradle, Docker, JavaScript, MySQL, Testing
+links: https://github.com/Shitanshu686, https://www.linkedin.com/in/shitanshu-jha-738012342/, https://dev.to/shitanshu686/fixing-a-mutable-state-leak-in-inmemorymodelregistry-java-21-esploro-groupregulus-36ko
 ---
 
 ## What I can do for you
